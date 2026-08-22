@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<<<<<<< HEAD
 <title>Exam Motivation</title>
 <style>
   :root { --bg1:#eef2ff; --bg2:#fdf2f8; --ink:#172033; --accent:#4f46e5; }
@@ -67,6 +68,35 @@ const messages = [
   "You've overcome hard things before. This is another one.",
   "Start where you feel strongest, build confidence, and keep moving.",
   "Future you will be proud that you didn't give up today."
+=======
+<title>IMSC Notes of Encouragement</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="d-flex align-items-center">
+<main class="container py-4 py-md-5">
+  <section class="message-card mx-auto text-center" aria-labelledby="page-title">
+    <div class="sparkle sparkle-one" aria-hidden="true">✦</div>
+    <div class="sparkle sparkle-two" aria-hidden="true">✧</div>
+    <div class="badge-pill mb-4">Good luck in your exams!</div>
+    <div class="mascot mb-3" aria-hidden="true">🌟</div>
+    <div class="message-wrap my-4 my-md-5">
+      <span class="quote-mark" aria-hidden="true">“</span>
+      <p id="message" class="message-text mb-0" aria-live="polite"></p>
+      <span class="quote-mark quote-mark-end" aria-hidden="true">”</span>
+    </div>
+    <button id="new-message" class="btn btn-lg message-button" type="button">
+      <span aria-hidden="true">↗</span> Give me another boost
+    </button>
+    <p class="small-note mb-0 mt-4">Well-wishes from the IMSC!</p>
+  </section>
+</main>
+<script>
+const messages = [
+  "Placeholder 1",
+  "Placeholder 2",
+  "Placeholder 3"
+>>>>>>> 7b2bd03 (first placeholder draft)
 ];
 
 function showRandomMessage() {
@@ -76,6 +106,10 @@ function showRandomMessage() {
   while (messages.length > 1 && next === current);
   document.getElementById("message").textContent = next;
 }
+<<<<<<< HEAD
+=======
+document.getElementById("new-message").addEventListener("click", showRandomMessage);
+>>>>>>> 7b2bd03 (first placeholder draft)
 showRandomMessage();
 </script>
 </body>
